@@ -1,0 +1,23 @@
+# Task: GraphRAG Platform Development (Phase 2)
+
+- [x] Platform Initialization <!-- id: 0 -->
+    - [x] Create Directory Structure (`src/ingestion`, `src/storage`, `src/analysis`) <!-- id: 1 -->
+    - [x] Create `platform_plan.md` (Architecture Design) <!-- id: 2 -->
+    - [x] Setup Environment (`requirements.txt`) <!-- id: 3 -->
+- [x] Module 1: Layout-Aware PDF Parsing <!-- id: 4 -->
+    - [x] Implement `PDFParser` using `pdf4llm` (Markdown conversion) <!-- id: 5 -->
+    - [x] Implement Chunking Strategy (Configurable Size/Overlap) <!-- id: 6 -->
+- [x] Module 2: Extraction & Logic <!-- id: 7 -->
+    - [x] Implement `EntityExtractor` (LLM-based S-P-O extraction) <!-- id: 8 -->
+    - [x] Implement `RelationshipExtractor` <!-- id: 9 -->
+- [x] Module 3: Storage Layer (3-Layer Architecture) <!-- id: 10 -->
+    - [x] Implement `VectorStore` (Qdrant Handler) <!-- id: 11 -->
+    - [x] Implement `GraphStore` (Neo4j Handler with Schema: Chunk -> Entity -> Community) <!-- id: 12 -->
+    - [x] Implement `EntityResolution` logic (Normalization) <!-- id: 13 -->
+    - [x] Verification <!-- id: 14 -->
+        - [x] Test with sample PDF <!-- id: 15 -->
+- [x] Module 4: Pipeline & API <!-- id: 16 -->
+    - [x] Create `IngestionPipeline` (Orchestrator for PDF -> Store) <!-- id: 17 -->
+    - [x] Support strategies: `Text2Cypher`, `VectorLink`, `Template`, `GraphRAG` <!-- id: 18 -->
+- [x] Module 5: UI (Streamlit) <!-- id: 19 -->
+    - [x] Create `app.py` for Configuration (Chunk/Overlap) and Strategy Selection <!-- id: 20 -->

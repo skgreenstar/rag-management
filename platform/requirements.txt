@@ -1,0 +1,14 @@
+neo4j
+qdrant-client
+openai
+pdf4llm
+streamlit
+flagembedding
+pandas
+pydantic
+tenacity
+langchain-text-splitters
+reportlab
+cdlib
+leidenalg
+igraph

@@ -1,0 +1,256 @@
+2026-01-29 13:58:51,455 - lightrag - INFO - OpenAI LLM Options: {}
+2026-01-29 13:58:51,455 - lightrag - INFO - Ollama Embedding Options: {}
+2026-01-29 13:58:54,715 - lightrag - INFO - Embedding config: binding=ollama model=bge-m3:latest embedding_dim=1024 max_token_size=8192
+2026-01-29 13:58:54,715 - lightrag - INFO - Send embedding dimension: False by env var (dimensions=1024, has_param=True, binding=ollama)
+2026-01-29 13:58:54,715 - lightrag - INFO - Embedding max_token_size: 8192 (from ollama provider default)
+2026-01-29 13:58:54,715 - lightrag - INFO - Reranking is disabled
+2026-01-29 13:58:57,975 - lightrag - INFO - [] Created new empty graph file: /Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-01-29 13:58:58,010 - lightrag - INFO - WebUI assets mounted at /webui
+2026-01-29 13:58:58,020 - uvicorn.error - INFO - Started server process [34363]
+2026-01-29 13:58:58,020 - uvicorn.error - INFO - Waiting for application startup.
+2026-01-29 13:58:58,020 - lightrag - INFO - [] Process 34363 KV load full_docs with 0 records
+2026-01-29 13:58:58,020 - lightrag - INFO - [] Process 34363 KV load text_chunks with 0 records
+2026-01-29 13:58:58,020 - lightrag - INFO - [] Process 34363 KV load full_entities with 0 records
+2026-01-29 13:58:58,020 - lightrag - INFO - [] Process 34363 KV load full_relations with 0 records
+2026-01-29 13:58:58,020 - lightrag - INFO - [] Process 34363 KV load entity_chunks with 0 records
+2026-01-29 13:58:58,021 - lightrag - INFO - [] Process 34363 KV load relation_chunks with 0 records
+2026-01-29 13:58:58,021 - lightrag - INFO - [] Process 34363 KV load llm_response_cache with 0 records
+2026-01-29 13:58:58,021 - lightrag - INFO - [] Process 34363 doc status load doc_status with 0 records
+2026-01-29 13:58:58,021 - uvicorn.error - INFO - Application startup complete.
+2026-01-29 13:58:58,021 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:9621 (Press CTRL+C to quit)
+2026-01-29 13:59:30,929 - uvicorn.access - INFO - 127.0.0.1:54063 - "GET / HTTP/1.1" 307
+2026-01-29 13:59:30,934 - uvicorn.access - INFO - 127.0.0.1:54063 - "GET /webui HTTP/1.1" 307
+2026-01-29 13:59:30,959 - uvicorn.access - INFO - 127.0.0.1:54064 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 200
+2026-01-29 13:59:30,959 - uvicorn.access - INFO - 127.0.0.1:54063 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 200
+2026-01-29 13:59:31,224 - uvicorn.access - INFO - 127.0.0.1:54063 - "GET /auth-status HTTP/1.1" 200
+2026-01-29 13:59:31,812 - uvicorn.access - INFO - 127.0.0.1:54063 - "GET /docs HTTP/1.1" 200
+2026-01-29 13:59:31,828 - uvicorn.access - INFO - 127.0.0.1:54070 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-01-29 13:59:31,829 - lightrag - INFO - [] Subgraph query successful | Node count: 0 | Edge count: 0
+2026-01-29 13:59:31,831 - uvicorn.access - INFO - 127.0.0.1:54071 - "GET /graphs?label=*&max_depth=3&max_nodes=1000 HTTP/1.1" 200
+2026-01-29 13:59:31,835 - uvicorn.access - INFO - 127.0.0.1:54064 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 200
+2026-01-29 13:59:31,836 - uvicorn.access - INFO - 127.0.0.1:54070 - "GET /webui/favicon.png HTTP/1.1" 200
+2026-01-29 13:59:31,840 - uvicorn.access - INFO - 127.0.0.1:54071 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 200
+2026-01-29 13:59:31,947 - uvicorn.access - INFO - 127.0.0.1:54064 - "GET /openapi.json HTTP/1.1" 200
+2026-01-29 14:11:15,942 - uvicorn.access - INFO - 127.0.0.1:57142 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 304
+2026-01-29 14:11:15,943 - uvicorn.access - INFO - 127.0.0.1:57143 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 304
+2026-01-29 14:11:16,179 - uvicorn.access - INFO - 127.0.0.1:57142 - "GET /webui/favicon.png HTTP/1.1" 304
+2026-01-29 14:11:16,275 - uvicorn.access - INFO - 127.0.0.1:57142 - "GET /docs HTTP/1.1" 200
+2026-01-29 14:11:16,281 - uvicorn.access - INFO - 127.0.0.1:57143 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-01-29 14:11:16,296 - uvicorn.access - INFO - 127.0.0.1:57143 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 304
+2026-01-29 14:11:16,296 - uvicorn.access - INFO - 127.0.0.1:57142 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 304
+2026-01-29 14:11:16,359 - uvicorn.access - INFO - 127.0.0.1:57142 - "GET /openapi.json HTTP/1.1" 200
+2026-01-29 14:11:41,804 - uvicorn.access - INFO - 127.0.0.1:57287 - "GET /docs HTTP/1.1" 200
+2026-01-29 14:11:41,810 - uvicorn.access - INFO - 127.0.0.1:57288 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-01-29 14:11:41,842 - uvicorn.access - INFO - 127.0.0.1:57287 - "GET /openapi.json HTTP/1.1" 200
+2026-01-29 14:12:50,850 - uvicorn.error - INFO - Shutting down
+2026-01-29 14:12:50,953 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-01-29 14:12:50,955 - lightrag - INFO - Successfully finalized 12 storages
+2026-01-29 14:12:50,955 - uvicorn.error - INFO - Application shutdown complete.
+2026-01-29 14:12:50,956 - uvicorn.error - INFO - Finished server process [34363]
+2026-01-29 14:12:52,687 - lightrag - INFO - OpenAI LLM Options: {}
+2026-01-29 14:12:52,687 - lightrag - INFO - Ollama Embedding Options: {}
+2026-01-29 14:12:52,740 - lightrag - INFO - Embedding config: binding=ollama model=bge-m3:latest embedding_dim=1024 max_token_size=8192
+2026-01-29 14:12:52,741 - lightrag - INFO - Send embedding dimension: False by env var (dimensions=1024, has_param=True, binding=ollama)
+2026-01-29 14:12:52,741 - lightrag - INFO - Embedding max_token_size: 8192 (from ollama provider default)
+2026-01-29 14:12:52,741 - lightrag - INFO - Reranking is disabled
+2026-01-29 14:12:52,956 - lightrag - INFO - [] Created new empty graph file: /Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-01-29 14:12:52,995 - lightrag - INFO - WebUI assets mounted at /webui
+2026-01-29 14:12:53,011 - uvicorn.error - INFO - Started server process [35059]
+2026-01-29 14:12:53,012 - uvicorn.error - INFO - Waiting for application startup.
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load full_docs with 0 records
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load text_chunks with 0 records
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load full_entities with 0 records
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load full_relations with 0 records
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load entity_chunks with 0 records
+2026-01-29 14:12:53,012 - lightrag - INFO - [] Process 35059 KV load relation_chunks with 0 records
+2026-01-29 14:12:53,013 - lightrag - INFO - [] Process 35059 KV load llm_response_cache with 0 records
+2026-01-29 14:12:53,013 - lightrag - INFO - [] Process 35059 doc status load doc_status with 0 records
+2026-01-29 14:12:53,013 - uvicorn.error - INFO - Application startup complete.
+2026-01-29 14:12:53,013 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:9621 (Press CTRL+C to quit)
+2026-01-29 14:12:56,307 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET / HTTP/1.1" 307
+2026-01-29 14:12:56,308 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET /webui HTTP/1.1" 307
+2026-01-29 14:12:56,342 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 304
+2026-01-29 14:12:56,344 - uvicorn.access - INFO - 127.0.0.1:57647 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 304
+2026-01-29 14:12:56,605 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET /auth-status HTTP/1.1" 200
+2026-01-29 14:12:56,689 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET /docs HTTP/1.1" 200
+2026-01-29 14:12:56,703 - uvicorn.access - INFO - 127.0.0.1:57647 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-01-29 14:12:56,714 - uvicorn.access - INFO - 127.0.0.1:57646 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 304
+2026-01-29 14:12:56,715 - uvicorn.access - INFO - 127.0.0.1:57647 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 304
+2026-01-29 14:12:56,801 - uvicorn.access - INFO - 127.0.0.1:57647 - "GET /openapi.json HTTP/1.1" 200
+2026-01-29 14:22:22,075 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET / HTTP/1.1" 307
+2026-01-29 14:22:22,077 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET /webui HTTP/1.1" 307
+2026-01-29 14:22:22,093 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 200
+2026-01-29 14:22:22,094 - uvicorn.access - INFO - 127.0.0.1:60054 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 200
+2026-01-29 14:22:22,338 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET /auth-status HTTP/1.1" 200
+2026-01-29 14:22:22,341 - uvicorn.access - INFO - 127.0.0.1:60054 - "GET /webui/favicon.png HTTP/1.1" 200
+2026-01-29 14:22:22,420 - uvicorn.access - INFO - 127.0.0.1:60054 - "GET /docs HTTP/1.1" 200
+2026-01-29 14:22:22,428 - uvicorn.access - INFO - 127.0.0.1:60061 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-01-29 14:22:22,429 - lightrag - INFO - [] Subgraph query successful | Node count: 0 | Edge count: 0
+2026-01-29 14:22:22,429 - uvicorn.access - INFO - 127.0.0.1:60062 - "GET /graphs?label=*&max_depth=3&max_nodes=1000 HTTP/1.1" 200
+2026-01-29 14:22:22,438 - uvicorn.access - INFO - 127.0.0.1:60062 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 200
+2026-01-29 14:22:22,438 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 200
+2026-01-29 14:22:22,500 - uvicorn.access - INFO - 127.0.0.1:60052 - "GET /openapi.json HTTP/1.1" 200
+2026-01-30 14:17:03,244 - uvicorn.access - INFO - 127.0.0.1:54704 - "POST /documents/paginated HTTP/1.1" 401
+2026-01-30 14:17:03,250 - uvicorn.access - INFO - 127.0.0.1:54704 - "GET /auth-status HTTP/1.1" 200
+2026-01-31 14:37:28,996 - uvicorn.access - INFO - 127.0.0.1:63089 - "POST /documents/paginated HTTP/1.1" 401
+2026-01-31 14:37:29,003 - uvicorn.access - INFO - 127.0.0.1:63089 - "GET /auth-status HTTP/1.1" 200
+2026-02-01 15:00:26,301 - uvicorn.access - INFO - 127.0.0.1:54836 - "POST /documents/paginated HTTP/1.1" 401
+2026-02-01 15:00:26,306 - uvicorn.access - INFO - 127.0.0.1:54836 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 10:27:53,313 - uvicorn.error - INFO - Shutting down
+2026-02-02 10:27:53,417 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-02 10:27:53,418 - lightrag - INFO - Successfully finalized 12 storages
+2026-02-02 10:27:53,419 - uvicorn.error - INFO - Application shutdown complete.
+2026-02-02 10:27:53,419 - uvicorn.error - INFO - Finished server process [35059]
+2026-02-02 10:27:57,319 - lightrag - INFO - OpenAI LLM Options: {}
+2026-02-02 10:27:57,319 - lightrag - INFO - Ollama Embedding Options: {}
+2026-02-02 10:27:57,383 - lightrag - INFO - Embedding config: binding=ollama model=bge-m3:latest embedding_dim=1024 max_token_size=8192
+2026-02-02 10:27:57,383 - lightrag - INFO - Send embedding dimension: False by env var (dimensions=1024, has_param=True, binding=ollama)
+2026-02-02 10:27:57,383 - lightrag - INFO - Embedding max_token_size: 8192 (from ollama provider default)
+2026-02-02 10:27:57,383 - lightrag - INFO - Reranking is disabled
+2026-02-02 10:27:57,610 - lightrag - INFO - [] Created new empty graph file: /Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-02-02 10:27:57,649 - lightrag - INFO - WebUI assets mounted at /webui
+2026-02-02 10:27:57,669 - uvicorn.error - INFO - Started server process [48023]
+2026-02-02 10:27:57,669 - uvicorn.error - INFO - Waiting for application startup.
+2026-02-02 10:27:57,669 - lightrag - INFO - [] Process 48023 KV load full_docs with 0 records
+2026-02-02 10:27:57,669 - lightrag - INFO - [] Process 48023 KV load text_chunks with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 KV load full_entities with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 KV load full_relations with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 KV load entity_chunks with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 KV load relation_chunks with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 KV load llm_response_cache with 0 records
+2026-02-02 10:27:57,670 - lightrag - INFO - [] Process 48023 doc status load doc_status with 0 records
+2026-02-02 10:27:57,670 - uvicorn.error - INFO - Application startup complete.
+2026-02-02 10:27:57,670 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:9621 (Press CTRL+C to quit)
+2026-02-02 10:28:04,070 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET / HTTP/1.1" 307
+2026-02-02 10:28:04,075 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /webui HTTP/1.1" 307
+2026-02-02 10:28:04,105 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 304
+2026-02-02 10:28:04,105 - uvicorn.access - INFO - 127.0.0.1:51495 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 304
+2026-02-02 10:28:04,355 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 10:28:04,449 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /docs HTTP/1.1" 200
+2026-02-02 10:28:04,459 - uvicorn.access - INFO - 127.0.0.1:51495 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 10:28:04,470 - uvicorn.access - INFO - 127.0.0.1:51495 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 304
+2026-02-02 10:28:04,471 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 304
+2026-02-02 10:28:04,553 - uvicorn.access - INFO - 127.0.0.1:51494 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 10:28:09,100 - uvicorn.error - INFO - Shutting down
+2026-02-02 10:28:09,202 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-02 10:28:09,203 - lightrag - INFO - Successfully finalized 12 storages
+2026-02-02 10:28:09,203 - uvicorn.error - INFO - Application shutdown complete.
+2026-02-02 10:28:09,203 - uvicorn.error - INFO - Finished server process [48023]
+2026-02-02 16:09:58,960 - lightrag - INFO - OpenAI LLM Options: {}
+2026-02-02 16:09:58,960 - lightrag - INFO - Ollama Embedding Options: {}
+2026-02-02 16:09:59,021 - lightrag - INFO - Embedding config: binding=ollama model=bge-m3:latest embedding_dim=1024 max_token_size=8192
+2026-02-02 16:09:59,021 - lightrag - INFO - Send embedding dimension: False by env var (dimensions=1024, has_param=True, binding=ollama)
+2026-02-02 16:09:59,021 - lightrag - INFO - Embedding max_token_size: 8192 (from ollama provider default)
+2026-02-02 16:09:59,021 - lightrag - INFO - Reranking is disabled
+2026-02-02 16:09:59,305 - lightrag - INFO - [] Created new empty graph file: /Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-02-02 16:09:59,345 - lightrag - INFO - WebUI assets mounted at /webui
+2026-02-02 16:09:59,364 - uvicorn.error - INFO - Started server process [60618]
+2026-02-02 16:09:59,364 - uvicorn.error - INFO - Waiting for application startup.
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load full_docs with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load text_chunks with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load full_entities with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load full_relations with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load entity_chunks with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load relation_chunks with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 KV load llm_response_cache with 0 records
+2026-02-02 16:09:59,365 - lightrag - INFO - [] Process 60618 doc status load doc_status with 0 records
+2026-02-02 16:09:59,366 - uvicorn.error - INFO - Application startup complete.
+2026-02-02 16:09:59,366 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:9621 (Press CTRL+C to quit)
+2026-02-02 16:10:02,608 - uvicorn.access - INFO - 127.0.0.1:57019 - "GET / HTTP/1.1" 307
+2026-02-02 16:10:02,630 - uvicorn.access - INFO - 127.0.0.1:57019 - "GET /webui HTTP/1.1" 307
+2026-02-02 16:10:02,662 - uvicorn.access - INFO - 127.0.0.1:57019 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 200
+2026-02-02 16:10:03,004 - uvicorn.access - INFO - 127.0.0.1:57020 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 16:10:03,190 - uvicorn.access - INFO - 127.0.0.1:57020 - "GET /docs HTTP/1.1" 200
+2026-02-02 16:10:03,197 - uvicorn.access - INFO - 127.0.0.1:57019 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 16:10:03,292 - uvicorn.access - INFO - 127.0.0.1:57020 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 16:10:12,107 - uvicorn.access - INFO - 127.0.0.1:57144 - "GET /webui/assets/index-8fiWFYnN.js HTTP/1.1" 200
+2026-02-02 16:10:12,109 - uvicorn.access - INFO - 127.0.0.1:57146 - "GET /webui/assets/index-DS3Wz1EX.css HTTP/1.1" 304
+2026-02-02 16:10:12,567 - uvicorn.access - INFO - 127.0.0.1:57144 - "GET /docs HTTP/1.1" 200
+2026-02-02 16:10:12,577 - uvicorn.access - INFO - 127.0.0.1:57144 - "POST /documents/paginated HTTP/1.1" 401
+2026-02-02 16:10:12,577 - uvicorn.access - INFO - 127.0.0.1:57146 - "GET /graph/label/popular?limit=300 HTTP/1.1" 401
+2026-02-02 16:10:12,598 - uvicorn.access - INFO - 127.0.0.1:57146 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 16:10:12,602 - uvicorn.access - INFO - 127.0.0.1:57144 - "GET /static/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 200
+2026-02-02 16:10:12,603 - uvicorn.access - INFO - 127.0.0.1:57146 - "GET /static/swagger-ui/swagger-ui.css HTTP/1.1" 200
+2026-02-02 16:10:12,604 - uvicorn.access - INFO - 127.0.0.1:57148 - "GET /webui/favicon.png HTTP/1.1" 304
+2026-02-02 16:10:12,618 - uvicorn.access - INFO - 127.0.0.1:57146 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 16:10:12,907 - uvicorn.access - INFO - 127.0.0.1:57144 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 16:12:57,867 - uvicorn.access - INFO - 127.0.0.1:59371 - "GET / HTTP/1.1" 307
+2026-02-02 16:12:57,877 - uvicorn.access - INFO - 127.0.0.1:59371 - "GET /webui HTTP/1.1" 307
+2026-02-02 16:12:58,189 - uvicorn.access - INFO - 127.0.0.1:59372 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 16:12:58,342 - uvicorn.access - INFO - 127.0.0.1:59372 - "GET /docs HTTP/1.1" 200
+2026-02-02 16:12:58,350 - uvicorn.access - INFO - 127.0.0.1:59371 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 16:12:58,402 - uvicorn.access - INFO - 127.0.0.1:59372 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 16:13:10,934 - uvicorn.access - INFO - 127.0.0.1:59532 - "GET /docs HTTP/1.1" 200
+2026-02-02 16:13:10,938 - uvicorn.access - INFO - 127.0.0.1:59533 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 16:13:10,984 - uvicorn.access - INFO - 127.0.0.1:59532 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 16:13:11,035 - uvicorn.access - INFO - 127.0.0.1:59532 - "GET /webui/favicon.png HTTP/1.1" 304
+2026-02-02 16:13:46,212 - lightrag - INFO - [] Process 60618 drop entities(file:/Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/vdb_entities.json)
+2026-02-02 16:13:46,214 - lightrag - INFO - [] Process 60618 drop relationships(file:/Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/vdb_relationships.json)
+2026-02-02 16:13:46,215 - lightrag - INFO - [] Process 60618 drop chunks(file:/Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/vdb_chunks.json)
+2026-02-02 16:13:46,215 - lightrag - INFO - [] Process 60618 drop graph file:/Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-02-02 16:13:46,219 - lightrag - INFO - [] Process 60618 drop text_chunks
+2026-02-02 16:13:46,219 - lightrag - INFO - [] Process 60618 drop full_docs
+2026-02-02 16:13:46,220 - lightrag - INFO - [] Process 60618 drop full_entities
+2026-02-02 16:13:46,220 - lightrag - INFO - [] Process 60618 drop full_relations
+2026-02-02 16:13:46,220 - lightrag - INFO - [] Process 60618 drop entity_chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - [] Process 60618 drop relation_chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - [] Process 60618 drop doc_status
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /text_chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /full_docs
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /full_entities
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /full_relations
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /entity_chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonKVStorage: /relation_chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped NanoVectorDBStorage: /entities
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped NanoVectorDBStorage: /relationships
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped NanoVectorDBStorage: /chunks
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped NetworkXStorage: /chunk_entity_relation
+2026-02-02 16:13:46,220 - lightrag - INFO - Successfully dropped JsonDocStatusStorage: /doc_status
+2026-02-02 16:13:46,221 - uvicorn.access - INFO - 127.0.0.1:60003 - "DELETE /documents HTTP/1.1" 200
+2026-02-02 16:13:46,228 - lightrag - INFO - [] Process 60618 drop llm_response_cache
+2026-02-02 16:13:46,228 - lightrag - INFO - Cleared all cache
+2026-02-02 16:13:46,228 - uvicorn.access - INFO - 127.0.0.1:60003 - "POST /documents/clear_cache HTTP/1.1" 200
+2026-02-02 16:21:36,463 - uvicorn.error - INFO - Shutting down
+2026-02-02 16:21:36,566 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-02 16:21:36,567 - lightrag - INFO - Successfully finalized 12 storages
+2026-02-02 16:21:36,568 - uvicorn.error - INFO - Application shutdown complete.
+2026-02-02 16:21:36,569 - uvicorn.error - INFO - Finished server process [60618]
+2026-02-02 16:29:38,593 - lightrag - INFO - OpenAI LLM Options: {}
+2026-02-02 16:29:38,593 - lightrag - INFO - Ollama Embedding Options: {}
+2026-02-02 16:29:38,648 - lightrag - INFO - Embedding config: binding=ollama model=bge-m3:latest embedding_dim=1024 max_token_size=8192
+2026-02-02 16:29:38,648 - lightrag - INFO - Send embedding dimension: False by env var (dimensions=1024, has_param=True, binding=ollama)
+2026-02-02 16:29:38,648 - lightrag - INFO - Embedding max_token_size: 8192 (from ollama provider default)
+2026-02-02 16:29:38,648 - lightrag - INFO - Reranking is disabled
+2026-02-02 16:29:38,885 - lightrag - INFO - [] Created new empty graph file: /Users/a10352/dev/graphRag/platform/external_tools/official_lightrag/rag_storage/graph_chunk_entity_relation.graphml
+2026-02-02 16:29:38,923 - lightrag - INFO - WebUI assets mounted at /webui
+2026-02-02 16:29:38,942 - uvicorn.error - INFO - Started server process [61805]
+2026-02-02 16:29:38,942 - uvicorn.error - INFO - Waiting for application startup.
+2026-02-02 16:29:38,942 - lightrag - INFO - [] Process 61805 KV load full_docs with 0 records
+2026-02-02 16:29:38,943 - lightrag - INFO - [] Process 61805 KV load text_chunks with 0 records
+2026-02-02 16:29:38,943 - lightrag - INFO - [] Process 61805 KV load full_entities with 0 records
+2026-02-02 16:29:38,943 - lightrag - INFO - [] Process 61805 KV load full_relations with 0 records
+2026-02-02 16:29:38,944 - lightrag - INFO - [] Process 61805 KV load entity_chunks with 0 records
+2026-02-02 16:29:38,944 - lightrag - INFO - [] Process 61805 KV load relation_chunks with 0 records
+2026-02-02 16:29:38,944 - lightrag - INFO - [] Process 61805 KV load llm_response_cache with 0 records
+2026-02-02 16:29:38,944 - lightrag - INFO - [] Process 61805 doc status load doc_status with 0 records
+2026-02-02 16:29:38,944 - uvicorn.error - INFO - Application startup complete.
+2026-02-02 16:29:38,945 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:9621 (Press CTRL+C to quit)
+2026-02-02 16:29:43,015 - uvicorn.access - INFO - 127.0.0.1:55064 - "GET /redoc HTTP/1.1" 200
+2026-02-02 16:29:43,610 - uvicorn.access - INFO - 127.0.0.1:55064 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 16:29:54,604 - uvicorn.access - INFO - 127.0.0.1:55099 - "GET /r HTTP/1.1" 404
+2026-02-02 16:29:54,674 - uvicorn.access - INFO - 127.0.0.1:55099 - "GET /favicon.ico HTTP/1.1" 404
+2026-02-02 16:29:58,813 - uvicorn.access - INFO - 127.0.0.1:55099 - "GET / HTTP/1.1" 307
+2026-02-02 16:29:58,816 - uvicorn.access - INFO - 127.0.0.1:55099 - "GET /webui HTTP/1.1" 307
+2026-02-02 16:29:59,064 - uvicorn.access - INFO - 127.0.0.1:55231 - "GET /auth-status HTTP/1.1" 200
+2026-02-02 16:29:59,142 - uvicorn.access - INFO - 127.0.0.1:55231 - "GET /docs HTTP/1.1" 200
+2026-02-02 16:29:59,155 - uvicorn.access - INFO - 127.0.0.1:55099 - "GET /graph/label/popular?limit=300 HTTP/1.1" 200
+2026-02-02 16:29:59,230 - uvicorn.access - INFO - 127.0.0.1:55231 - "GET /openapi.json HTTP/1.1" 200
+2026-02-02 17:25:34,933 - uvicorn.access - INFO - 127.0.0.1:59820 - "POST /documents/scan HTTP/1.1" 200
+2026-02-02 17:25:34,949 - lightrag - INFO - Found 0 files to index.
+2026-02-02 17:25:34,949 - lightrag - INFO - No upload file found, check if there are any documents in the queue...
+2026-02-02 17:25:34,951 - lightrag - INFO - No documents to process
+2026-02-02 17:29:40,206 - uvicorn.error - INFO - Shutting down
+2026-02-02 17:29:40,310 - uvicorn.error - INFO - Waiting for application shutdown.
+2026-02-02 17:29:40,314 - lightrag - INFO - Successfully finalized 12 storages
+2026-02-02 17:29:40,316 - uvicorn.error - INFO - Application shutdown complete.
+2026-02-02 17:29:40,317 - uvicorn.error - INFO - Finished server process [61805]
